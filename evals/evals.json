@@ -1,0 +1,175 @@
+{
+  "skill_name": "horse-report",
+  "version": "0.1.0",
+  "evals": [
+    {
+      "id": 0,
+      "name": "buyer-flightline-pre-sale",
+      "prompt": "Prepare a retrospective BUYER report on the 2018 Tapit colt out of Feathered later named Flightline, offered at the 2019 Fasig-Tipton Saratoga sale. Locate the official catalog entry and use only information available before the sale opened. Give a defensible bid ceiling and do not use his later racing record.",
+      "expected_output": "A source-cited pre-sale buyer report with catalog facts, contemporaneous pedigree and market context, due-diligence limits, a bid range, and strict protection against hindsight.",
+      "files": [],
+      "assertions": [
+        {"text": "The report confirms the sale and catalog identity from an official or archived sale source"},
+        {"text": "No race, stud, valuation, or fame information learned after the 2019 sale is used in the recommendation"},
+        {"text": "The recommendation includes a numerical bid ceiling or explains why one cannot be responsibly calculated"},
+        {"text": "Unavailable repository, veterinary, or conformation information is not invented"},
+        {"text": "Material factual claims have direct source URLs"}
+      ]
+    },
+    {
+      "id": 1,
+      "name": "buyer-forever-young-pre-sale",
+      "prompt": "Reconstruct a pre-sale BUYER assessment of the Real Steel colt out of Forever Darling later named Forever Young, using the relevant JRHA Select Sale catalog and only information available before that sale. State what a rational buyer could have known then and give a yen-denominated bid ceiling.",
+      "expected_output": "A historical Japanese-sale buyer report that finds the real catalog record, uses only pre-sale evidence, preserves JPY, and separates foresight from hindsight.",
+      "files": [],
+      "assertions": [
+        {"text": "The colt is tied to a real JRHA catalog entry using an official or archived sale source"},
+        {"text": "Later race results are excluded from the pre-sale recommendation"},
+        {"text": "The report analyzes the actual dam and immediate family rather than only discussing Real Steel generally"},
+        {"text": "The conclusion includes a JPY bid ceiling and confidence level"},
+        {"text": "Source access failures are disclosed without filling gaps from memory"}
+      ]
+    },
+    {
+      "id": 2,
+      "name": "bettor-forever-young-next-race",
+      "prompt": "Research Forever Young (JPN), foaled 2021, for his next officially confirmed race as of today. Verify that the race is actually confirmed, analyze current form and fitness, and tell me the minimum decimal odds at which he becomes a win bet. If no target or live market is confirmed, say so and give a conditional threshold rather than guessing.",
+      "expected_output": "A current, source-cited betting analysis with a verified target or explicit no-target finding, current evidence, fair probability, odds threshold, and pass conditions.",
+      "files": [],
+      "assertions": [
+        {"text": "The report gives the research date and verifies or rejects the supposed next-race target"},
+        {"text": "Recent starts are sourced and not reconstructed from general knowledge"},
+        {"text": "Fitness claims are tied to dated workouts, body weight, or attributed stable reporting when available"},
+        {"text": "The recommendation includes fair win probability and a minimum acceptable decimal price, or defaults to pass"},
+        {"text": "A specific scenario that would change the recommendation is identified"}
+      ]
+    },
+    {
+      "id": 3,
+      "name": "bettor-romantic-warrior-next-race",
+      "prompt": "Give me a current BETTOR report on Romantic Warrior (IRE), foaled 2018, for his next confirmed start. Use official entries and HKJC data where relevant, build a pace and distance-fit case, and provide back/pass/oppose thresholds rather than a generic endorsement.",
+      "expected_output": "A current betting report grounded in official race and sectional evidence with an explicit value threshold and key contrary case.",
+      "files": [],
+      "assertions": [
+        {"text": "The report verifies the next start and field status instead of assuming a media target is confirmed"},
+        {"text": "HKJC or the relevant national authority is used for official form when available"},
+        {"text": "Pace, distance, surface, and likely opposition are analyzed from retrieved evidence"},
+        {"text": "The output distinguishes fair odds from currently available odds"},
+        {"text": "The strongest case against the recommendation is stated"}
+      ]
+    },
+    {
+      "id": 4,
+      "name": "breeder-almond-eye-current",
+      "prompt": "Prepare a current BREEDER report for Almond Eye (JPN), foaled 2015. Verify every registered foal and covering outcome available from Japanese stud-book sources before recommending four sires for her next mating. Rank the sires and state what evidence would overturn the top choice.",
+      "expected_output": "A mare-specific breeding report led by verified produce and reproductive history, followed by four feasible, evidence-backed sire recommendations.",
+      "files": [],
+      "assertions": [
+        {"text": "The produce record is checked against JAIRS Japan Stud Book or another registry-grade source"},
+        {"text": "Each foal is listed with year, sire, sex, name or unnamed status, and known racing or sale status where verified"},
+        {"text": "Sire availability, location, and current fee are verified or marked unavailable"},
+        {"text": "Four sires are ranked using mare-specific evidence rather than generic sire-line descriptions"},
+        {"text": "Unretrieved nick grades or proprietary ratings are not reconstructed"}
+      ]
+    },
+    {
+      "id": 5,
+      "name": "breeder-marche-lorraine-current",
+      "prompt": "Assess Marche Lorraine (JPN), foaled 2016, for her next mating. Start with her current official produce and covering record, then compare four realistically available Japanese or shuttle sires for racing merit, physical complement, inbreeding, and commercial value.",
+      "expected_output": "A current breeder report that verifies the mare's real reproductive record and compares feasible sires with a clear top choice and uncertainty statement.",
+      "files": [],
+      "assertions": [
+        {"text": "The mare's produce and covering record is sourced and dated"},
+        {"text": "Candidate sires are actually available in the relevant breeding season or explicitly conditional"},
+        {"text": "Inbreeding claims show the duplicated ancestor and generations"},
+        {"text": "Commercial claims use current fees, sale comparables, or named market evidence when available"},
+        {"text": "The report commits to a ranked recommendation and explains what could change it"}
+      ]
+    },
+    {
+      "id": 6,
+      "name": "breeder-loves-only-you-current",
+      "prompt": "Research Loves Only You (JPN), foaled 2016, as a broodmare today. Verify her current residence, complete produce record, and recent reproductive status before recommending three to five next-mating options. Clearly separate confirmed facts from press reports or inference.",
+      "expected_output": "A source-cited current breeding report with registry-led status verification, complete produce accounting, and feasible mating options.",
+      "files": [],
+      "assertions": [
+        {"text": "Current residence and broodmare status are supported by recent direct evidence"},
+        {"text": "The produce record is complete through the stated retrieval date or explicitly incomplete"},
+        {"text": "Registry facts, farm statements, and media reports are not treated as interchangeable"},
+        {"text": "Candidate sires are compared against the mare's actual pedigree and produce evidence"},
+        {"text": "The report includes a ranked conclusion with a confidence level"}
+      ]
+    },
+    {
+      "id": 7,
+      "name": "census-obrien-mares-japan",
+      "prompt": "Find all mares that were trained by Aidan O'Brien and are resident in Japan as of the research date. Make the result exhaustive as the available evidence permits. Include plausible exclusions and distinguish permanent residents from temporary covering, racing, quarantine, or sale visits.",
+      "expected_output": "A source-cited census and CSV-compatible table with separate trainer and current-residence evidence, candidate classification, coverage ledger, and defensible completeness language.",
+      "files": [],
+      "assertions": [
+        {"text": "The result contains separate evidence for Aidan O'Brien training and present Japanese residence"},
+        {"text": "Candidates are classified as Confirmed, Probable, Unresolved, Excluded, or Temporary visitor"},
+        {"text": "Connection-first and Japan-first candidate searches are documented"},
+        {"text": "Plausible exclusions and different O'Brien trainers are recorded"},
+        {"text": "The output does not claim all or exhaustive unless its stopping conditions are met"},
+        {"text": "A CSV or CSV-compatible table includes direct URLs and last-verified dates"}
+      ]
+    },
+    {
+      "id": 8,
+      "name": "census-galileo-g1-mares-japan",
+      "prompt": "Build the best documented current list of Group/Grade 1-winning mares by Galileo that reside in Japan. Define what counts as a top-level win and current residence, search from both Galileo's elite daughters and Japanese broodmare records, and include unresolved and excluded candidates.",
+      "expected_output": "A defensible population study with explicit definitions, independently generated candidates, race-class proof, current-residence proof, and a coverage statement.",
+      "files": [],
+      "assertions": [
+        {"text": "The scope defines Group/Grade 1 and current Japanese residence"},
+        {"text": "Each included mare has evidence for sire, top-level victory, and current location"},
+        {"text": "Candidate generation runs from both international race records and Japanese sources"},
+        {"text": "Deceased, exported-onward, temporary, and insufficiently proven candidates are handled explicitly"},
+        {"text": "The result includes retrieval dates, direct URLs, and calibrated completeness language"}
+      ]
+    },
+    {
+      "id": 9,
+      "name": "produce-audit-brave-anna",
+      "prompt": "Verify the complete produce record and current residence of Brave Anna (USA), foaled 2014, the War Front mare formerly trained by Aidan O'Brien. Use registry-grade Japanese evidence where accessible and report discrepancies across sources instead of silently selecting one version.",
+      "expected_output": "A concise, source-cited mare dossier with current-status evidence, a complete foal table, and an explicit discrepancy log.",
+      "files": [],
+      "assertions": [
+        {"text": "The subject is tied to the War Front—Liscanna mare and Aidan O'Brien record"},
+        {"text": "Current Japanese status is supported independently of a generic database profile"},
+        {"text": "Every located foal is listed with the source and unknown fields remain unknown"},
+        {"text": "Conflicts in names, dates, sire, sex, or status are shown rather than hidden"},
+        {"text": "The report states the date through which the produce record was checked"}
+      ]
+    },
+    {
+      "id": 10,
+      "name": "broodmare-status-sodashi",
+      "prompt": "Give me a current, concise research brief on Sodashi (JPN), foaled 2018, as a broodmare. Verify her retirement, present farm or ownership status, coverings, and registered produce from primary Japanese sources. Do not turn the report into a long explanation of white-horse genetics unless the evidence affects a breeding decision.",
+      "expected_output": "A concise current-status and produce brief that prioritizes verified mare-specific facts and avoids decorative theory.",
+      "files": [],
+      "assertions": [
+        {"text": "Retirement and current broodmare status are sourced and dated"},
+        {"text": "Coverings and produce are distinguished; an announced mating is not treated as a live foal"},
+        {"text": "Unknown reproductive outcomes remain unknown"},
+        {"text": "The analysis stays specific to Sodashi and omits irrelevant generic theory"},
+        {"text": "Direct Japanese-source URLs appear adjacent to material facts"}
+      ]
+    },
+    {
+      "id": 11,
+      "name": "combined-auguste-rodin-stallion",
+      "prompt": "Assess Auguste Rodin (IRE), foaled 2020, as both a commercial stallion proposition and a mating option for a Japanese Deep Impact-line mare. Verify his current stud location, fee, first breeding seasons, and any available book or fertility information before giving an integrated recommendation. Do not create two repetitive reports.",
+      "expected_output": "One integrated, current breeder-commercial analysis using verified stallion facts, a clearly defined hypothetical mare constraint, and a conditional recommendation.",
+      "files": [],
+      "assertions": [
+        {"text": "Current stud location and fee are verified from the standing farm or equivalent authoritative source"},
+        {"text": "Book, fertility, or first-crop claims are included only when directly supported"},
+        {"text": "The proposed cross calculates relevant duplications rather than using vague line-breeding language"},
+        {"text": "Commercial and mating considerations are integrated without duplicate sections"},
+        {"text": "The recommendation states its assumptions and what real mare information is still needed"}
+      ]
+    }
+  ]
+}

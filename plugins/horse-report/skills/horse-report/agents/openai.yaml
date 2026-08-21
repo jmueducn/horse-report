@@ -1,0 +1,4 @@
+interface:
+  display_name: "Horse Research & Reports"
+  short_description: "Global horse research, reports, and censuses"
+  default_prompt: "Use $horse-report to research this horse or horse population with source-cited evidence and an appropriate report or census."

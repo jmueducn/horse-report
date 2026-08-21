@@ -1,0 +1,36 @@
+{
+  "name": "horse-report",
+  "version": "0.1.0",
+  "description": "Source-cited global thoroughbred research for buying, betting, breeding, and population studies.",
+  "author": {
+    "name": "Pengyu Chang",
+    "url": "https://github.com/jmueducn"
+  },
+  "homepage": "https://github.com/jmueducn/horse-report",
+  "repository": "https://github.com/jmueducn/horse-report",
+  "license": "Apache-2.0",
+  "keywords": [
+    "horse-racing",
+    "thoroughbred",
+    "pedigree",
+    "bloodstock",
+    "studbook"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Horse Research & Reports",
+    "shortDescription": "Research thoroughbreds with cited global sources.",
+    "longDescription": "Research named horses or defined populations for buying, betting, breeding, pedigree, sales, and stud-book questions, with source-cited reports and tables.",
+    "developerName": "Pengyu Chang",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Analysis",
+      "Document generation"
+    ],
+    "websiteURL": "https://github.com/jmueducn/horse-report",
+    "privacyPolicyURL": "https://github.com/jmueducn/horse-report/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/jmueducn/horse-report/blob/main/TERMS.md",
+    "defaultPrompt": "Research this horse or horse population with source-cited evidence and a clear conclusion."
+  }
+}

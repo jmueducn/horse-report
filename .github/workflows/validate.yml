@@ -1,0 +1,21 @@
+name: Validate horse-report
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check repository structure and evaluations
+        run: python3 scripts/check_release.py
+      - name: Build release archives
+        run: python3 scripts/build_release.py
