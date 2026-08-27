@@ -142,3 +142,5 @@ The narrative summary must include:
 - notable exclusions and temporary visitors;
 - coverage ledger;
 - limitations and last-verified date.
+
+Keep the row fields tied to the inclusion test. If you add incidental details such as a recent foal's sex or sire, either cross-check them to the same standard or label them as source-specific; a peripheral conflict must not silently enter an otherwise verified census.

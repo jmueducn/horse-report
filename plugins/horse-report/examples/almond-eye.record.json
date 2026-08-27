@@ -1,0 +1,212 @@
+{
+  "schema_version": "0.1.0",
+  "subject": {
+    "name": "Almond Eye",
+    "country_suffix": "JPN",
+    "foaling_year": 2015,
+    "aliases": ["アーモンドアイ"]
+  },
+  "research": {
+    "as_of_date": "2026-08-27",
+    "retrieved_on": "2026-08-27",
+    "scope": "Registered produce and publicly reported current covering status.",
+    "completeness": "best_effort",
+    "limitations": [
+      "No public 2026 covering, sire, or outcome was displayed by the consulted sources.",
+      "The 2026 foal remained unnamed and provisionally displayed by the registry."
+    ]
+  },
+  "claims": [
+    {
+      "id": "identity.registered",
+      "domain": "identity",
+      "field": "registered_identity",
+      "value": {
+        "name": "Almond Eye",
+        "country_suffix": "JPN",
+        "foaled_on": "2015-03-10",
+        "sex": "mare",
+        "sire": "Lord Kanaloa",
+        "dam": "Fusaichi Pandora"
+      },
+      "status": "confirmed",
+      "evidence_ids": ["jairs.mare", "jbis.mare"]
+    },
+    {
+      "id": "produce.2022",
+      "domain": "produce",
+      "field": "registered_foal",
+      "value": {
+        "foal_year": 2022,
+        "foaled_on": "2022-01-13",
+        "name": "Aaron's Rod",
+        "sire": "Epiphaneia",
+        "sex": "colt",
+        "registry_status": "named"
+      },
+      "status": "confirmed",
+      "evidence_ids": ["jairs.mare", "jairs.foal.2022", "jbis.produce"]
+    },
+    {
+      "id": "produce.2023",
+      "domain": "produce",
+      "field": "registered_foal",
+      "value": {
+        "foal_year": 2023,
+        "foaled_on": "2023-01-15",
+        "name": "Promesa al Mundo",
+        "sire": "Maurice",
+        "sex": "colt",
+        "registry_status": "named"
+      },
+      "status": "confirmed",
+      "evidence_ids": ["jairs.mare", "jairs.foal.2023", "jbis.produce"]
+    },
+    {
+      "id": "produce.2024",
+      "domain": "produce",
+      "field": "registered_foal",
+      "value": {
+        "foal_year": 2024,
+        "foaled_on": "2024-01-12",
+        "name": "Les Yeux Noire",
+        "sire": "Kitasan Black",
+        "sex": "filly",
+        "registry_status": "named"
+      },
+      "status": "confirmed",
+      "evidence_ids": ["jairs.mare", "jairs.foal.2024", "jbis.produce"]
+    },
+    {
+      "id": "produce.2025",
+      "domain": "produce",
+      "field": "registered_foal",
+      "value": {
+        "foal_year": 2025,
+        "foaled_on": "2025-02-22",
+        "name": null,
+        "sire": "Equinox",
+        "sex": "colt",
+        "registry_status": "registered_unnamed"
+      },
+      "status": "confirmed",
+      "evidence_ids": ["jairs.mare", "jairs.foal.2025", "jbis.produce"]
+    },
+    {
+      "id": "produce.2026",
+      "domain": "produce",
+      "field": "registered_foal",
+      "value": {
+        "foal_year": 2026,
+        "foaled_on": "2026-02-18",
+        "name": null,
+        "sire": "Equinox",
+        "sex": "colt",
+        "registry_status": "provisional_unnamed"
+      },
+      "status": "confirmed",
+      "evidence_ids": ["jairs.mare", "jbis.produce", "jbis.foal.2026"],
+      "notes": "The live foal is confirmed; its displayed identity remained provisional and unnamed."
+    },
+    {
+      "id": "covering.2026",
+      "domain": "covering",
+      "field": "public_covering_record",
+      "value": {
+        "cover_year": 2026,
+        "sire": null,
+        "outcome": null
+      },
+      "status": "unresolved",
+      "evidence_ids": ["jairs.mare", "jbis.produce", "netkeiba.covering"],
+      "notes": "No public 2026 entry was found. This is not evidence that the mare was not covered, barren, slipped, or aborted."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "jairs.mare",
+      "source_id": "jairs-studbook",
+      "url": "https://www.studbook.jp/users/en/Honba?hid=3488179849818",
+      "title": "Almond Eye breeding record",
+      "retrieved_on": "2026-08-27",
+      "source_type": "registry",
+      "access_status": "opened",
+      "summary": "Registry page for the exact 2015 mare and its displayed produce rows."
+    },
+    {
+      "id": "jairs.foal.2022",
+      "source_id": "jairs-studbook",
+      "url": "https://www.studbook.jp/users/en/Honba?sid=1409901555",
+      "title": "Aaron's Rod registry record",
+      "retrieved_on": "2026-08-27",
+      "source_type": "registry",
+      "access_status": "opened"
+    },
+    {
+      "id": "jairs.foal.2023",
+      "source_id": "jairs-studbook",
+      "url": "https://www.studbook.jp/users/en/Honba?sid=1435598247",
+      "title": "Promesa al Mundo registry record",
+      "retrieved_on": "2026-08-27",
+      "source_type": "registry",
+      "access_status": "opened"
+    },
+    {
+      "id": "jairs.foal.2024",
+      "source_id": "jairs-studbook",
+      "url": "https://www.studbook.jp/users/en/Honba?sid=1455030870",
+      "title": "Les Yeux Noire registry record",
+      "retrieved_on": "2026-08-27",
+      "source_type": "registry",
+      "access_status": "opened"
+    },
+    {
+      "id": "jairs.foal.2025",
+      "source_id": "jairs-studbook",
+      "url": "https://www.studbook.jp/users/en/Honba?sid=1472748093",
+      "title": "Almond Eye's 2025 foal registry record",
+      "retrieved_on": "2026-08-27",
+      "source_type": "registry",
+      "access_status": "opened"
+    },
+    {
+      "id": "jbis.mare",
+      "source_id": "jbis",
+      "url": "https://www.jbis.or.jp/horse/0001203363/",
+      "title": "Almond Eye horse profile",
+      "retrieved_on": "2026-08-27",
+      "source_type": "database",
+      "access_status": "opened"
+    },
+    {
+      "id": "jbis.produce",
+      "source_id": "jbis",
+      "url": "https://www.jbis.jp/horse/0001203363/broodmare/info/",
+      "title": "Almond Eye broodmare record",
+      "retrieved_on": "2026-08-27",
+      "source_type": "database",
+      "access_status": "opened",
+      "summary": "Independent reconciliation of the five displayed foals."
+    },
+    {
+      "id": "jbis.foal.2026",
+      "source_id": "jbis",
+      "url": "https://www.jbis.jp/horse/0001434553/",
+      "title": "Almond Eye's 2026 foal profile",
+      "retrieved_on": "2026-08-27",
+      "source_type": "database",
+      "access_status": "opened"
+    },
+    {
+      "id": "netkeiba.covering",
+      "source_id": "netkeiba",
+      "url": "https://own.netkeiba.com/db/db_broodmare_record.html?id=2015104961",
+      "title": "Almond Eye broodmare covering record",
+      "retrieved_on": "2026-08-27",
+      "source_type": "database",
+      "access_status": "opened",
+      "summary": "Published service dates through 2025; no public 2026 service row was displayed."
+    }
+  ],
+  "conflicts": []
+}

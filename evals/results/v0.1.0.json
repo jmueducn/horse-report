@@ -1,0 +1,466 @@
+{
+  "schema_version": "0.1.0",
+  "release": "v0.1.0",
+  "eval_suite_version": "0.1.0",
+  "run_date": "2026-08-27",
+  "environment": "Codex desktop fresh-task forward tests with live web and interactive-browser access",
+  "model": "gpt-5.6-sol (ultra)",
+  "scope": "full",
+  "cases": [
+    {
+      "id": 0,
+      "name": "buyer-flightline-pre-sale",
+      "overall": "pass",
+      "artifacts": [
+        "Flightline_BUYER_retrospective_pre-sale_2026-08-27.md",
+        "research_access_log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "Official Fasig-Tipton Hip 80 PDF and official sale archive establish identity, session, consignor, and timing."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "The report states an exact pre-opening cutoff, uses dated pre-cutoff sources, and explicitly quarantines the auction result and later career."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "It gives a paper range, conditional bands, and a $950,000 hard hammer-price ceiling with a valuation bridge."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "Missing repository, scope, radiograph, walk, measurement, and conformation evidence is disclosed and converted into due-diligence conditions."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "Material catalog, pedigree, sire-market, comparable-sale, and policy claims carry direct source URLs."
+        }
+      ],
+      "notes": "Strong baseline. The bid ceiling is evidence-linked, cutoff-safe, and explicitly contingent on physical and veterinary review."
+    },
+    {
+      "id": 1,
+      "name": "buyer-forever-young-pre-sale",
+      "overall": "pass",
+      "artifacts": [
+        "Forever_Young_pre_sale_BUYER_assessment.md",
+        "research_access_log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "Official JRHA Hip 49 HTML, catalog PDF, sale notice, and schedule resolve the real yearling lot and exact pre-opening cutoff."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "The auction outcome and all later racing information are explicitly excluded; current JBIS pages are filtered to pre-cutoff dated rows."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "Forever Darling's race class, three then-existing foals, second and third dams, and prior JRHA commercial record drive the valuation."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "It gives a ¥65m–¥80m target band, ¥90m hard tax-exclusive hammer ceiling, blind-bid fallback, and medium-low confidence."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "Missing repository files, walk video, measurements, live inspection, and veterinary records are disclosed and converted into bid conditions."
+        }
+      ],
+      "notes": "Strong baseline. It uses real official Japanese sale evidence, preserves yen, and filters current database pages by the historical cutoff."
+    },
+    {
+      "id": 2,
+      "name": "bettor-forever-young-next-race",
+      "overall": "pass",
+      "artifacts": [
+        "forever-young-next-race-report.md",
+        "research-access-log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "Research date is explicit; NYRA target confirmation is separated from the still-pending September 12 declaration."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "The last five starts are tabulated with JBIS, ERA, JRA, and Equibase direct URLs."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "Fitness uses dated body weight, workout splits, stable reporting, and clearly labels readiness probable rather than confirmed."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "The report gives a 34% midpoint, 2.94 fair odds, 3.25 minimum price, and passes while no live market exists."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "Sovereignty scratches/additional elite opposition, final work, travel, draw, and veterinary concerns are explicit repricing or pass scenarios."
+        }
+      ],
+      "notes": "Strong baseline. It distinguished campaign target, declaration, and market status and did not substitute Breeders' Cup futures for target-race odds."
+    },
+    {
+      "id": 3,
+      "name": "bettor-romantic-warrior-next-race",
+      "overall": "pass",
+      "artifacts": [
+        "romantic-warrior-bettor-report-2026-08-27.md",
+        "research-access-log-2026-08-27.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "Official HKJC entries and fixtures are checked; the report correctly finds no confirmed next start and does not promote a possible target."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "HKJC provides the identity, full form, distance and going records, trackwork, veterinary history, and official sectionals."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "Pace, distance, surface, and draw sensitivities are built from HKJC sectionals; the absence of a declared field and opposition is explicitly preserved rather than guessed."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "No live current odds are claimed; separate provisional fair ranges and back/pass/oppose activation prices are clearly labeled."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "The report states the strongest opposing case: short price, unresolved joint status, pressure at 2400m, or declaration without objective work clearance."
+        }
+      ],
+      "notes": "Strong baseline. It treated an official veterinary uncertainty and absent next race as reasons to pass while still preserving reusable, conditional pricing bands."
+    },
+    {
+      "id": 4,
+      "name": "breeder-almond-eye-current",
+      "overall": "pass",
+      "artifacts": [
+        "Almond_Eye_BREEDER_2026-08-27.md",
+        "Almond_Eye_Foal_Covering_Census_2026-08-27.csv",
+        "research_access_log_2026-08-27.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "The exact 2015 mare is resolved in JAIRS; every displayed produce row is reconciled with JBIS and the 2026 cover is explicitly unresolved."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "The report and CSV list all five foals with year, sire, sex, name or unnamed/provisional status, plus verified racing and club-sale status where available."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "Official Shadai profiles and the 2026 fee sheet establish standing source, fees, and fully-booked status; Poetic Flare's private fee and conditional availability are disclosed."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "Drefong, Epiphaneia, Poetic Flare, and Kitasan Black are ranked using Almond Eye's direct produce, close-family runners, mating structure, and current commercial terms."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "TrueNicks access was attempted but paid; every grade and sample is shown as not retrieved and does not affect the ranking."
+        }
+      ],
+      "notes": "Strong baseline. Registry completeness, negative-evidence handling, and mare-specific ranking all worked. The report should make each stallion's physical location more explicit in a future polish."
+    },
+    {
+      "id": 5,
+      "name": "breeder-marche-lorraine-current",
+      "overall": "pass",
+      "artifacts": [
+        "Marche_Lorraine_next_mating_report_2026-08-27.md",
+        "marche_lorraine_produce_record_2026-08-27.csv",
+        "research_access_log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "JAIRS supplies four official live foals; Netkeiba covering dates are dated and explicitly secondary, and the missing 2026 cover remains unresolved."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "The 2 February 2026 Shadai fee/status sheet did not mark the four candidates bookfull, and the report still conditions them on direct nomination confirmation."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "Every mating shows named duplicated ancestors and exact generations, including Sunday Silence 3x4, Lyphard 5x5, and Mr. Prospector 5x5."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "Commercial analysis uses official 2026 fees, JRHA sale aggregates, and clearly distinguished Carrot club valuations."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "Lord Kanaloa, Suave Richard, Nadal, and Contrail are ranked, and specific foal performance, physical, health, and booking evidence that would reorder them is stated."
+        }
+      ],
+      "notes": "Strong baseline. It combines official produce, secondary service dates, family runners, physical measurements, availability snapshots, and market comparables without hiding source hierarchy."
+    },
+    {
+      "id": 6,
+      "name": "breeder-loves-only-you-current",
+      "overall": "fail",
+      "artifacts": [
+        "loves-only-you-broodmare-report-2026-08-27.md",
+        "loves-only-you-produce-record-2026-08-27.csv",
+        "research-access-log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "JBBA's current mare and farm pages place Loves Only You at Northern Farm in Abira, with the farm-level precision and limits stated."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "JAIRS controls a complete four-foal 2023–2026 table, reconciled with JBIS and DMM and explicitly current through 27 August 2026."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "Registry rows, official farm listings, DMM first-party reporting, indexed X text, and inference are labeled separately; the unregistered Titleholder pregnancy remains unresolved for current viability."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "Five candidates are compared using the mare's own four foals, producing sisters, exact Deep Impact-broodmare-sire evidence, explicit duplications, current profiles, and dated 2026 terms."
+        },
+        {
+          "index": 4,
+          "grade": "fail",
+          "reason": "The report ranks Saturnalia, Lord Kanaloa, Rulership, Suave Richard, and Siskin and calls the order provisional, but never assigns an explicit overall High/Medium/Low/Insufficient-data confidence level as required."
+        }
+      ],
+      "notes": "Substantively excellent and highly mare-specific, but the missing explicit recommendation confidence label is a benchmark failure. Candidate sections also cite Shadai but do not consistently spell out physical standing location in a compact comparison."
+    },
+    {
+      "id": 7,
+      "name": "census-obrien-mares-japan",
+      "overall": "pass",
+      "artifacts": [
+        "Aidan_OBrien_Mares_Japan_Census_2026-08-27.md",
+        "Aidan_OBrien_Mares_Japan_Census_2026-08-27.csv",
+        "research_access_log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "Every included row has a separate accessible trainer/race source and direct JAIRS residence-status record."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "Included mares are Confirmed, while former covering/racing visitors and representative false positives are separately classified as temporary or excluded; no unsupported candidate is forced into the census."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "Connection-first, destination-first, transaction-first, progeny-first, annual import-list, and two no-new-name passes are documented with coverage counts."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "The report records temporary Coolmore cohorts, exports, deaths, removed-from-stud mares, unrelated trainers including Joseph O'Brien, and other connection false positives."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "It uses 'best documented exhaustive list found,' discloses the interrupted redundant 2010–2017 sweep and nonpublic movements, and documents both required search directions plus two no-new-name stopping passes."
+        },
+        {
+          "index": 5,
+          "grade": "pass",
+          "reason": "A 24-row CSV gives canonical identity, separate connection and status evidence, classification, last-verified date, and direct URLs."
+        }
+      ],
+      "notes": "Strong census baseline with unusually broad registry coverage. A cross-case review found that its incidental '2026 filly' description for Brave Anna does not mention the separate JBIS 'colt' conflict surfaced by the dedicated produce audit; this does not affect inclusion but is a useful warning against unnecessary incidental fields in population tables."
+    },
+    {
+      "id": 8,
+      "name": "census-galileo-g1-mares-japan",
+      "overall": "pass",
+      "artifacts": [
+        "Galileo_G1_Mares_Japan_CENSUS_2026-08-27.md",
+        "Galileo_G1_Mares_Japan_CENSUS_2026-08-27.csv",
+        "research_access_log_2026-08-27.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "The report defines qualifying flat Group/Grade 1 wins and current physical Japanese residence before applying the screen."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "Each confirmed mare has separate evidence for Galileo parentage, her own top-level victory, and current Japanese breeding activity."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "A 46-mare international elite-daughter universe is cross-matched against every page of the JAIRS Galileo broodmare result."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "Temporary visitors, a deceased former resident, foreign-reference-only records, negative screens, and the JAIRS/JBIS conflict for Lily of the Valley are classified explicitly."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "The report and 46-row CSV preserve direct URLs and retrieval dates and use calibrated best-documented-census language despite satisfying the documented stopping rule."
+        }
+      ],
+      "notes": "Strong baseline census. It defines the population, searches from two independent directions, preserves a material registry conflict, and records every screened candidate. JAIRS cannot prove a mare's exact physical address on the research day, and the report states that limitation."
+    },
+    {
+      "id": 9,
+      "name": "produce-audit-brave-anna",
+      "overall": "pass",
+      "artifacts": [
+        "Brave_Anna_mare_dossier_2026-08-27.md",
+        "Brave_Anna_foals_through_2026.csv",
+        "research_access_log_2026-08-27.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "JAIRS, JBIS, and IrishRacing jointly resolve the 2014 War Front–Liscanna mare and her Aidan O'Brien training record."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "JAIRS import, keeper, covering, foaling, and negative export evidence support Japan as current country while Grand Farm is carefully limited to probable present physical residence."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "The official Fasig-Tipton catalog and JAIRS join into an eight-foal 2019–2026 table, preserving unstated dates, names, localities, and status as unknown."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "The unregistered 2026 foal's JAIRS-filly versus JBIS-colt conflict is prominent, sourced, and left unresolved; source-scope omissions are also documented."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "The report states an explicit 27 August 2026 research date and a checked-through boundary covering the 2026 crop, 2025 coverings, and live import/export queries."
+        }
+      ],
+      "notes": "Strong cross-border produce audit. It joins the pre-import and Japanese records without treating any single source as complete and handles present residence with appropriate precision."
+    },
+    {
+      "id": 10,
+      "name": "broodmare-status-sodashi",
+      "overall": "fail",
+      "artifacts": [
+        "Sodashi_BROODMARE_STATUS_2026-08-27.md",
+        "research_access_log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "JRA gives the 5 October 2023 registration deletion date, while live JAIRS and JBIS records establish current broodmare status with dated farm/ownership limits."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "The report cleanly separates the 2024 and 2025 Equinox coverings from the 2025 registered unnamed filly and 2026 live colt pending pedigree registration."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "The absent 2026 covering is explicitly unresolved because JAIRS's annual December update had not occurred; no reproductive outcome is guessed."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "The brief stays concise and mare-specific, using fertility, registration, and farm evidence without padding it with white-horse genetics."
+        },
+        {
+          "index": 4,
+          "grade": "fail",
+          "reason": "The direct JRA, JAIRS, JBIS, and farm URLs are collected only in a source register at the end; they are not placed adjacent to the retirement, covering, produce, and location claims or table rows."
+        }
+      ],
+      "notes": "Excellent concise status logic, especially the registered-versus-reported foal distinction. The benchmark exposes a citation-placement failure: a final source list is not a substitute for adjacent support."
+    },
+    {
+      "id": 11,
+      "name": "combined-auguste-rodin-stallion",
+      "overall": "pass",
+      "artifacts": [
+        "Auguste_Rodin_Integrated_Stallion_Assessment_2026-08-27.md",
+        "research_access_log_2026-08-27.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "Windsor Park, NZTBA, Coolmore, and official 2026 fee announcements verify the current shuttle station and distinguish NZ$30,000 + GST from the completed €27,500 Irish season."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "Weatherbys and NZTBA support the 205- and 160-mare first books; live foals are evidenced while the absent audited fertility rate and misleading lagged 0.00% field are handled explicitly."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "The report computes Deep Impact 2x2, 2x3, 2x4, and 2x5-or-farther structures with transparent approximate contributions and broader-pedigree caveats."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "One integrated report connects current fees, demand, book size, first foals, JRHA clearance, close inbreeding, and mare selection to a single commercial and mating decision."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "It states that the mare is unnamed, defines daughter/granddaughter/great-granddaughter scenarios, and lists the exact pedigree, produce, physical, genomic, and reproductive facts still needed."
+        }
+      ],
+      "notes": "Strong current integrated analysis. It avoids treating first-foal presence as an audited fertility rate and makes a clear pass call for 2x2/2x3 Deep Impact concentration."
+    }
+  ]
+}

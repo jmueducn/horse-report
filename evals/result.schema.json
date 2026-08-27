@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jmueducn/horse-report/blob/main/evals/result.schema.json",
+  "title": "Horse Report evaluation result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "release",
+    "eval_suite_version",
+    "run_date",
+    "environment",
+    "scope",
+    "cases"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "release": {"type": "string", "pattern": "^v[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "eval_suite_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "run_date": {"type": "string", "format": "date"},
+    "environment": {"type": "string", "minLength": 1},
+    "model": {"type": "string"},
+    "scope": {"enum": ["full", "targeted"]},
+    "base_release": {"type": "string", "pattern": "^v[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "overall", "artifacts", "assertions", "notes"],
+        "properties": {
+          "id": {"type": "integer", "minimum": 0},
+          "name": {"type": "string", "minLength": 1},
+          "overall": {"enum": ["pass", "fail", "blocked"]},
+          "artifacts": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1}
+          },
+          "assertions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["index", "grade", "reason"],
+              "properties": {
+                "index": {"type": "integer", "minimum": 0},
+                "grade": {"enum": ["pass", "fail", "blocked"]},
+                "reason": {"type": "string", "minLength": 1},
+                "evidence": {"type": "string"}
+              }
+            }
+          },
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"scope": {"const": "targeted"}}},
+      "then": {"required": ["base_release"]}
+    }
+  ]
+}

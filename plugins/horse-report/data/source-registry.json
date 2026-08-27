@@ -1,0 +1,178 @@
+{
+  "schema_version": "0.1.0",
+  "updated_on": "2026-08-27",
+  "sources": [
+    {
+      "id": "jairs-studbook",
+      "name": "JAIRS Japan Stud Book",
+      "base_url": "https://www.studbook.jp/users/en/UserMenu",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "registry",
+      "roles": [
+        "identity",
+        "pedigree",
+        "produce",
+        "covering",
+        "import_export",
+        "stallion_registry"
+      ],
+      "access_methods": ["interactive_browser", "authenticated_browser"],
+      "languages": ["en", "ja"],
+      "notes": "Registry-grade source. Record whether the result page was actually opened; the menu or a search snippet is not evidence for a horse-specific claim."
+    },
+    {
+      "id": "jbis",
+      "name": "JBIS-Search",
+      "base_url": "https://www.jbis.or.jp/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "primary_industry",
+      "roles": ["identity", "pedigree", "produce", "race", "sale", "breeder"],
+      "access_methods": ["web", "interactive_browser"],
+      "languages": ["ja", "en"],
+      "notes": "Use direct horse, pedigree, broodmare, sale, or result pages and retain the resolved record URL."
+    },
+    {
+      "id": "jra",
+      "name": "Japan Racing Association",
+      "base_url": "https://www.jra.go.jp/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "official",
+      "roles": ["race", "entry", "result", "workout", "body_weight", "racing_status"],
+      "access_methods": ["web", "interactive_browser"],
+      "languages": ["ja", "en"],
+      "notes": "Primary authority for JRA entries, declarations, results, and official race-day data."
+    },
+    {
+      "id": "jra-international",
+      "name": "Horse Racing in Japan (JRA international site)",
+      "base_url": "https://japanracing.jp/en/",
+      "jurisdictions": ["JPN", "INTL"],
+      "authority_tier": "official",
+      "roles": ["race", "result", "rating", "international_campaign", "news"],
+      "access_methods": ["web", "interactive_browser"],
+      "languages": ["en", "ja", "zh", "ko", "fr"],
+      "notes": "Official JRA international site and a useful English-language route for Japanese results, graded races, overseas campaigns, and ratings."
+    },
+    {
+      "id": "nar",
+      "name": "National Association of Racing",
+      "base_url": "https://www.keiba.go.jp/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "official",
+      "roles": ["local_race", "entry", "result", "local_racing_status", "connections"],
+      "access_methods": ["web", "interactive_browser"],
+      "languages": ["ja"],
+      "notes": "Primary authority for Japan's local-government racing. Use it alongside JRA for horses whose form or registration spans both systems."
+    },
+    {
+      "id": "netkeiba",
+      "name": "Netkeiba",
+      "base_url": "https://www.netkeiba.com/",
+      "jurisdictions": ["JPN", "INTL"],
+      "authority_tier": "secondary",
+      "roles": ["race", "pedigree", "produce", "news", "market", "connections"],
+      "access_methods": ["web", "interactive_browser", "authenticated_browser"],
+      "languages": ["ja"],
+      "notes": "Useful discovery and cross-check source. Do not treat a profile update timestamp as proof of current residence or reproductive status."
+    },
+    {
+      "id": "jrha",
+      "name": "Japan Racing Horse Association",
+      "base_url": "https://www.jrha.or.jp/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "primary_industry",
+      "roles": ["sale", "catalog", "sale_result", "consignor", "pedigree"],
+      "access_methods": ["web", "interactive_browser"],
+      "languages": ["ja", "en"],
+      "notes": "Primary source for Select Sale catalogs and results. Preserve the sale year, session, hip, and currency."
+    },
+    {
+      "id": "northern-farm",
+      "name": "Northern Farm",
+      "base_url": "https://www.northernfarm.jp/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "official",
+      "roles": ["breeder", "farm", "sale", "residence", "news"],
+      "access_methods": ["web", "interactive_browser", "authenticated_browser"],
+      "languages": ["ja"],
+      "notes": "Use public pages for farm statements and sale information. Owner-only pages require an authorized session."
+    },
+    {
+      "id": "jbba-uma-furusato",
+      "name": "JBBA Uma Furusato",
+      "base_url": "https://uma-furusato.com/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "primary_industry",
+      "roles": ["horse_location", "farm_location", "retirement", "stallion", "news"],
+      "access_methods": ["web", "interactive_browser"],
+      "languages": ["ja"],
+      "notes": "Useful first-party industry directory for named horses and farms. State whether location is resolved only to farm level and retain the page date or retrieval date."
+    },
+    {
+      "id": "silk-horse-club",
+      "name": "Silk Horse Club",
+      "base_url": "https://www.silkhorseclub.jp/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "official",
+      "roles": ["ownership", "retirement", "fitness", "news", "club_sale"],
+      "access_methods": ["web", "interactive_browser", "authenticated_browser"],
+      "languages": ["ja"],
+      "notes": "Public announcements are citable. Member updates require the user's authorized access and must not be republished."
+    },
+    {
+      "id": "dmm-banusy",
+      "name": "DMM BANUSY",
+      "base_url": "https://banusy.dmm.com/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "official",
+      "roles": ["ownership", "fitness", "retirement", "youngstock", "news", "club_sale"],
+      "access_methods": ["web", "interactive_browser", "authenticated_browser"],
+      "languages": ["ja"],
+      "notes": "Public horse and recruitment pages are citable first-party sources. Member-only updates require authorized access and must not be republished."
+    },
+    {
+      "id": "carrot-club",
+      "name": "Carrot Club",
+      "base_url": "https://carrotclub.net/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "official",
+      "roles": ["ownership", "fitness", "retirement", "news", "club_sale"],
+      "access_methods": ["web", "interactive_browser", "authenticated_browser"],
+      "languages": ["ja"],
+      "notes": "Use public announcements and募集 records directly. Member updates require the user's authorized session and must not be exposed in public datasets."
+    },
+    {
+      "id": "shadai-stallion-station",
+      "name": "Shadai Stallion Station",
+      "base_url": "https://shadai-ss.com/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "official",
+      "roles": ["stallion_location", "stallion_fee", "stallion_roster", "news"],
+      "access_methods": ["web", "interactive_browser"],
+      "languages": ["ja"],
+      "notes": "Primary farm source for its standing roster and announced fees; retain the breeding season with every fee."
+    },
+    {
+      "id": "sunday-thoroughbred-club",
+      "name": "Sunday Thoroughbred Club",
+      "base_url": "https://www.sundaytc.co.jp/",
+      "jurisdictions": ["JPN"],
+      "authority_tier": "official",
+      "roles": ["ownership", "fitness", "news", "club_sale"],
+      "access_methods": ["web", "interactive_browser", "authenticated_browser"],
+      "languages": ["ja", "en"],
+      "notes": "Public pages are citable. Member-only horse updates require authorized access and must not be exposed in public datasets."
+    },
+    {
+      "id": "x-attributed",
+      "name": "Attributed X post",
+      "base_url": "https://x.com/",
+      "jurisdictions": ["INTL"],
+      "authority_tier": "lead_only",
+      "roles": ["announcement", "fitness", "travel", "race_day_observation", "discovery"],
+      "access_methods": ["web", "interactive_browser", "authenticated_browser"],
+      "languages": ["en", "ja"],
+      "notes": "Use a direct post from a named account as attributed evidence or a lead. It does not replace registry, official entry, or residence proof."
+    }
+  ]
+}

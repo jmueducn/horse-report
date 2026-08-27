@@ -1,0 +1,86 @@
+{
+  "schema_version": "0.1.0",
+  "release": "v0.1.1",
+  "eval_suite_version": "0.1.0",
+  "run_date": "2026-08-27",
+  "environment": "Codex desktop targeted regression: Sodashi fresh with live sources; Loves Only You redrafted from the reviewed v0.1.0 evidence fixture after two live-source runs stalled before producing artifacts",
+  "model": "gpt-5.6-sol (ultra)",
+  "scope": "targeted",
+  "base_release": "v0.1.0",
+  "cases": [
+    {
+      "id": 6,
+      "name": "breeder-loves-only-you-current",
+      "overall": "pass",
+      "artifacts": [
+        "loves-only-you-broodmare-report-2026-08-27.md",
+        "regression-log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "The redraft preserves recent JBBA mare/farm evidence for Northern Farm, Abira, and states farm-level precision and unavailable exact-unit evidence."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "All four 2023–2026 foals and the four corresponding registered covers remain complete and dated through 27 August 2026."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "JAIRS registry facts, JBBA residence evidence, DMM first-party reporting, the indexed social post, inference, and unresolved pregnancy viability are distinguished at the point of use."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "The five candidates remain tied to the mare's own produce, producing sisters, exact Deep Impact-mare evidence, explicit hypothetical duplications, and dated 2026 fee/book terms."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "The conclusion keeps the ranked five-sire order and now explicitly states Moderate confidence for the mating order, with separate high, low, and unresolved confidence components."
+        }
+      ],
+      "notes": "Targeted artifact-redraft regression passes the previously failing confidence assertion without changing the reviewed evidence. This was not a new live-source run; two attempted live reruns stalled before producing artifacts."
+    },
+    {
+      "id": 10,
+      "name": "broodmare-status-sodashi",
+      "overall": "pass",
+      "artifacts": [
+        "Sodashi_BROODMARE_STATUS_2026-08-27.md",
+        "research_access_log.md"
+      ],
+      "assertions": [
+        {
+          "index": 0,
+          "grade": "pass",
+          "reason": "JRA retirement, JAIRS broodmare records, and dated ownership/farm evidence are stated with direct adjacent URLs and calibrated current-status wording."
+        },
+        {
+          "index": 1,
+          "grade": "pass",
+          "reason": "The two Equinox coverings are separated from the 2025 registered unnamed filly and the 2026 live colt still pending pedigree registration."
+        },
+        {
+          "index": 2,
+          "grade": "pass",
+          "reason": "The missing 2026 covering remains unresolved until JAIRS's stated December update rather than being treated as an outcome."
+        },
+        {
+          "index": 3,
+          "grade": "pass",
+          "reason": "The brief remains concise and Sodashi-specific; coat color receives only a short commercial caution tied to the two actual foals."
+        },
+        {
+          "index": 4,
+          "grade": "pass",
+          "reason": "Direct JRA, JAIRS, JBIS, Northern Farm, and owner-authorized post URLs now sit beside the material retirement, location, covering, and produce claims and table evidence."
+        }
+      ],
+      "notes": "Targeted regression passes. The revised delivery gate corrected the baseline citation-placement failure without bloating the report."
+    }
+  ]
+}

@@ -10,7 +10,16 @@
 - Supports English, Japanese, bilingual, Markdown, CSV, and Word-oriented deliverables.
 - Separates retrieved facts from interpretation and states when decisive data could not be accessed.
 
-The package contains instructions and source-routing knowledge. It does not bundle proprietary racing data, paid reports, credentials, or an MCP server.
+The package contains instructions, source-routing knowledge, open schemas, and a small cited example record. It does not bundle a proprietary racing database, paid reports, credentials, or an MCP server.
+
+Phase 2 has begun with a lightweight, open evidence format and Japanese source registry. See [docs/PHASE_2_DATA_LAYER.md](docs/PHASE_2_DATA_LAYER.md). Live source adapters and MCP tools are not included yet.
+
+## Evaluation status
+
+- Full `v0.1.0` forward test: **10/12 cases** and **59/61 assertions** passed. The two failures were an omitted explicit confidence label and non-adjacent citations; no hallucination, identity, hindsight-cutoff, or fabricated-source failure was accepted. See [evals/results/v0.1.0.json](evals/results/v0.1.0.json).
+- `v0.1.1` targeted regression: both affected cases and all ten assertions passed. The result records one fresh live run and one evidence-fixture redraft, with the two stalled live attempts disclosed. See [evals/regressions/v0.1.1-targeted.json](evals/regressions/v0.1.1-targeted.json).
+
+A complete fresh `v0.1.1` suite remains a gate before a later marketplace or major public release.
 
 ## Install in Codex from this folder
 
@@ -48,9 +57,15 @@ Invoke `$horse-report` explicitly or ask a matching question naturally:
 plugins/horse-report/                  Installable plugin
   .codex-plugin/plugin.json            Plugin manifest
   skills/horse-report/                  The single skill
+  schemas/                              Horse-record and source-registry schemas
+  data/                                 Japanese-first source routing registry
+  examples/                             Validated evidence-record examples
+  scripts/                              Dependency-free evidence validator
 evals/evals.json                       Real-horse evaluation cases
+evals/README.md                        End-to-end benchmark runbook
 examples/prompts.md                    Starter prompts
 docs/DATA_AND_SOURCES.md               Data, access, and citation policy
+docs/PHASE_2_DATA_LAYER.md             Evidence format and live-data roadmap
 docs/RELEASE_CHECKLIST.md              Public-release checklist
 ```
 

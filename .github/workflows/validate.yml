@@ -17,5 +17,14 @@ jobs:
           python-version: "3.12"
       - name: Check repository structure and evaluations
         run: python3 scripts/check_release.py
+      - name: Validate Phase 2 evidence foundation
+        run: |
+          python3 plugins/horse-report/scripts/validate_data.py plugins/horse-report/data/source-registry.json
+          python3 plugins/horse-report/scripts/validate_data.py plugins/horse-report/examples/almond-eye.record.json --sources plugins/horse-report/data/source-registry.json
+          python3 -m unittest discover -s tests
+      - name: Validate reviewed evaluation records
+        run: |
+          python3 scripts/check_eval_results.py evals/results/v0.1.0.json
+          python3 scripts/check_eval_results.py evals/regressions/v0.1.1-targeted.json
       - name: Build release archives
         run: python3 scripts/build_release.py

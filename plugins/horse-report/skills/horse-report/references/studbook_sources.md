@@ -2,7 +2,7 @@
 
 The registries of record for mares, produce records, registered names, and dam-line classification. Use these when the question is about a broodmare, a foal's official identity, a female family, or pedigree provenance — i.e. most of BREEDER mode and the pedigree sections of BUYER mode.
 
-A mare is identified by **registered name + country suffix + foaling year** (e.g., "Urban Sea (USA), 1989"). Always pin down the suffix — many mares share names across jurisdictions.
+A mare's robust join key is **registered name + country suffix + foaling year** (e.g., "Urban Sea (USA), 1989"). Use it when joining sources or resolving a real namesake conflict; when the user's subject is already unambiguous, keep identity resolution brief.
 
 ---
 
@@ -29,8 +29,7 @@ Each country's stud book is the authoritative source for that jurisdiction's bre
 
 The official Japanese Stud Book authority's searchable database, run by the Japan Association for International Racing and Stud Book. **The single best English-language route into Japanese breeding data** — JBIS and Netkeiba are Japanese-first, but this site offers full English navigation.
 
-- **English entry point:** `https://www.studbook.jp/users/en/UserMenu` (Japanese: drop the `/en/`)
-- **Scope:** 400,000+ registered thoroughbreds; records maintained since 2002.
+- **Entry points:** `https://www.studbook.jp/users/en/UserMenu` (English) and `https://www.studbook.jp/users/ja/UserMenu` (Japanese).
 - **Lookups available:**
   - Horse search by name (registry-grade identity, registration status, breeding eligibility)
   - **Broodmare produce records** — every foal of a mare, registry-confirmed (the authoritative version of the produce table you'd otherwise piece together from Wikipedia)
@@ -42,6 +41,7 @@ The official Japanese Stud Book authority's searchable database, run by the Japa
 - **Cite as:** "Per the JAIRS Japan Stud Book (studbook.jp), [mare]'s registered produce: …"
 - **Use it as the primary registry check for any Japanese-registered mare** — and cross-check JBIS/Netkeiba against it when they disagree (the Stud Book is authoritative for registry facts: names, dates, produce).
 - **Watch out for:** as a registry it gives the official record, not racing form or commentary — pair it with Netkeiba/JRA for race results and with the club/trade-paper sources for condition.
+- An open record, keeper field, or locally registered foal is not by itself real-time proof of physical residence. Pair it with recent activity or a current farm/club source when location is decisive.
 
 ---
 
@@ -79,7 +79,7 @@ For US/EU pedigrees, note proximity to landmark blue-hen families — **La Troie
 ## Looking up a mare by name — workflow
 
 1. **Resolve identity:** get registered name + country suffix + foaling year. If you only have a Japanese name, romanize and also keep the katakana. If you only have a partial name, search `pedigreequery.com` and the relevant national book.
-2. **Produce record:** equineline (NA), JBIS broodmare page (JP — search `site:jbis.or.jp <katakana>` first, since direct URLs often 404), Weatherbys (GB/IRE), or pedigreequery.com (free global, lists offspring). List every foal: year, sire, sex, name, and race result if any.
+2. **Produce record:** the relevant national stud book first—JAIRS for Japan, Equineline/American Stud Book for North America, Weatherbys for GB/IRE—then JBIS or another direct database as a cross-check. List every foal: year, sire, sex, name, registration status, and race result if verified.
 3. **Female family:** get the Bruce Lowe number and check Reines-de-Course / Thoroughbred Heritage for blue-hen status.
 4. **Cross-check:** national book and a pedigree database will sometimes disagree on a foal's name or a date. Note the conflict; treat the national stud book as authoritative for registry facts.
 

@@ -1,5 +1,22 @@
 # Japan Sources
 
+## JAIRS Japan Stud Book (studbook.jp)
+
+The Japanese Stud Book is the registry authority for identity, registered produce, covering returns, import/export movements, and recorded changes such as death or removal from stud.
+
+**Start pages:** `https://www.studbook.jp/users/en/UserMenu` (English) and `https://www.studbook.jp/users/ja/UserMenu` (Japanese). Search interactively when direct fetching fails, then preserve the resolved horse-record URL rather than citing the menu or a search snippet.
+
+**Best for:**
+- Registered identity, pedigree, sex, color, and foaling date
+- Broodmare produce and covering returns
+- Keeper/farm fields as recorded for a covering or foaling year
+- Import, export, death, and put-out-of-stud events
+
+**Watch out for:**
+- An open record is not real-time physical tracking. Pair it with recent breeding activity or a current farm/club statement when present residence matters.
+- Distinguish registered produce from provisional or Return-of-Mare entries using the site's notation guide.
+- The English display can compress Japanese owner, keeper, producing-farm, and locality fields. Check the Japanese labels when those distinctions affect the answer.
+
 ## Netkeiba (netkeiba.com / db.netkeiba.com)
 
 The de facto database for Japanese racing. Free tier covers nearly everything needed for a report.
@@ -23,10 +40,10 @@ Then resolve to the horse's profile: `https://db.netkeiba.com/horse/<8-digit-id>
 
 Japan Bloodstock Information System, operated by the Japan Bloodhorse Breeders' Association. Use JAIRS Japan Stud Book as the registry authority and JBIS as a major pedigree, breeding, and racing information source.
 
-**Finding the right URL:** Direct `https://www.jbis.or.jp/horse/<id>/...` URLs frequently return 404 even when the page exists — the site's URL structure changes and old IDs go stale. The reliable approach is to **first search Google for `site:jbis.or.jp <katakana name>`** and follow the link Google returns, rather than guessing URL patterns. If a JBIS link in a Google result also 404s, try the search-engine cache or fall back to Netkeiba + Wikipedia for the same data — both are usually adequate.
+**Finding the right URL:** Search `site:jbis.or.jp <registered name or katakana name>` and open the resolved profile before following its pedigree, broodmare, race, or sale tabs. Do not guess an ID or treat a search snippet as the record.
 
 **Best for:**
-- Official pedigree and registration
+- Pedigree, breeding, race, and sale cross-checks
 - Broodmare sire / female-family branch
 - Sale price at JRHA Select Sale, foal share / club shares if applicable
 - Sibling list with race records
@@ -34,7 +51,20 @@ Japan Bloodstock Information System, operated by the Japan Bloodhorse Breeders' 
 
 **Watch out for:**
 - Prefer JBIS over crowd-edited summaries for pedigree and breeder information, but defer to JAIRS Japan Stud Book for registry facts.
-- For produce records, JA and EN Wikipedia (`ja.wikipedia.org/wiki/<katakana>` and `en.wikipedia.org/wiki/<English name>_(horse)`) often have a clean produce table when JBIS won't load.
+- If a broodmare page will not load, use JAIRS as the controlling registry source and another direct primary or industry source as the cross-check. Do not replace missing registry evidence with a crowd-edited produce table.
+
+## JBBA Uma Furusato (uma-furusato.com)
+
+The Japan Bloodhorse Breeders' Association's named-horse and farm directory can provide a current farm-level residence signal, retirement context, and a linked farm address.
+
+**Best for:**
+- Named retired horses and stallions
+- Farm-level standing location and farm directory details
+- A current cross-check when JAIRS records breeding activity but not a precise present address
+
+**Watch out for:**
+- State the precision actually shown: farm-level evidence is not a same-day barn, paddock, or GPS confirmation.
+- Cite both the named-horse page and linked farm page when the location conclusion relies on both.
 
 ## JRHA (jrha.or.jp)
 
@@ -54,12 +84,13 @@ Club-owned horses (a major share of JRA runners) get detailed update posts from 
 
 | Club | URL | Notes |
 |---|---|---|
-| Sunday Racing (サンデーレーシング) | sundayracing.co.jp | Top club; many G1 winners |
-| Carrot Club (キャロットクラブ) | carrot-club.com | Sister club to Sunday; same farm |
-| Silk Racing (シルクレーシング) | silkclub.jp | Equinox's club; very detailed updates |
-| Tokyo Thoroughbred Club (東京サラブレッドクラブ) | tokyo-tc.co.jp | Smaller but quality |
-| G1 Racing Club | g1racing.jp | — |
-| Lord Horse Club (ロードホースクラブ) | lord-hc.jp | Northern Farm-affiliated |
+| Sunday Thoroughbred Club (サンデーサラブレッドクラブ) | `https://www.sundaytc.co.jp/` | Public club and recruitment pages; member updates require authorization |
+| Carrot Club (キャロットクラブ) | `https://carrotclub.net/` | Public club news,募集 records, and broodmare/foal features |
+| Silk Horse Club (シルク・ホースクラブ) | `https://www.silkhorseclub.jp/` | Public club, recruitment, and feature pages |
+| DMM BANUSY | `https://banusy.dmm.com/` | Public horse/recruitment pages and first-party updates |
+| Tokyo Thoroughbred Club (東京サラブレッドクラブ) | `https://www.tokyo-tc.com/` | Public recruitment and news pages; some content is member-only |
+| G1 Thoroughbred Club | `https://www.g1tc.co.jp/` | Public club and recruitment pages |
+| Lord Horse Club (ロードホースクラブ) | `https://lord-to.co.jp/` | Public club and recruitment pages |
 
 **Best for:**
 - Trainer comments after recent works
@@ -70,6 +101,7 @@ Club-owned horses (a major share of JRA runners) get detailed update posts from 
 **Watch out for:**
 - Most club sites require member login for the latest updates. Public-facing news posts are usually available without login.
 - Tone is promotional — discount glowing language but trust factual data (weights, work times, locations).
+- Cite a direct public horse or announcement page, not merely the club homepage. Do not republish member-only text or expose authenticated URLs/session data.
 
 ## JRA official (jra.go.jp)
 
