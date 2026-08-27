@@ -22,6 +22,12 @@ Adapt the report to the language and format requested. For bilingual reports, us
 
 For bilingual delivery, write **English first, then Japanese**, with each section fully self-contained. Do not generate both languages automatically when the user asks for only one.
 
+## Non-negotiable delivery checks
+
+- Put a direct source URL beside each material fact and decision-table row. A source register may help navigation, but it does not satisfy this requirement by itself.
+- End every BUYER, BETTOR, or BREEDER recommendation with two explicit labels: **Verdict:** and **Confidence: High / Medium / Low / Insufficient data**. Words such as “provisional” or “conditional” do not replace the confidence label.
+- Give the research/as-of date near the title. Date changing facts such as fees, books, entries, odds, coverings, residence, fitness, and ownership.
+
 ---
 
 ## BUYER mode
@@ -89,6 +95,7 @@ For bilingual delivery, write **English first, then Japanese**, with each sectio
 - **Pedigree analysis**: dam line strengths (speed / stamina / class), inbreeding patterns to consider or avoid
 - **Nicks**: TrueNicks rating for prospective sires; broader patterns from the dam line's successful crosses
 - **Sire shortlist**: 3-5 sires with rationale (physical complement, nick rating, commercial appeal, stud fee value)
+- **Availability table**: one row per sire with `Rank | Sire | Standing farm and country | Fee season | Fee | Booking status | Evidence date and direct URL`. If the intended season is not published, show the latest verified season as planning context and label the future term unavailable. Never infer physical standing location solely from a fee-sheet link.
 - **Recommendation**:
   - Top sire pick + reasoning
   - Alternatives by category (commercial / racing / value)
@@ -100,6 +107,7 @@ For bilingual delivery, write **English first, then Japanese**, with each sectio
 - **血統分析**: 母系の特徴（スピード/スタミナ/底力）、避けるべき・狙うべきインブリード
 - **ニックス**: 候補種牡馬とのニックス評価、母系の好相性パターン
 - **種牡馬候補**: 3〜5頭の種牡馬と推奨理由（馬体補完、ニックス、市場性、種付料）
+- **供用・種付条件表**: 各候補について `順位 | 種牡馬 | 供用牧場・国 | 料金年度 | 種付料 | 予約状況 | 確認日・直接URL` を明記。次年度条件が未発表なら、直近の確認済み年度を参考情報として示し、未発表と明記する。
 - **推奨**:
   - 第一候補の種牡馬と理由
   - カテゴリー別の代替候補（市場性重視 / 競走重視 / コスト重視）

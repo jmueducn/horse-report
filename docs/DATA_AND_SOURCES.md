@@ -2,7 +2,7 @@
 
 ## What this repository contains
 
-This repository contains original workflow instructions, research checklists, source directories, report templates, and evaluation prompts. It does not contain a racing database or licensed stud-book dataset.
+This repository contains original workflow instructions, research checklists, source directories, report templates, evaluation prompts, open schemas, and small normalized example records. It does not contain a racing database or licensed stud-book dataset. Example records contain concise factual fields and direct links, not copied source pages.
 
 ## Third-party data
 

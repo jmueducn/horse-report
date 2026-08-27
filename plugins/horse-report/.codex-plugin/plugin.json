@@ -1,6 +1,6 @@
 {
   "name": "horse-report",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Source-cited global thoroughbred research for buying, betting, breeding, and population studies.",
   "author": {
     "name": "Pengyu Chang",
@@ -31,6 +31,10 @@
     "websiteURL": "https://github.com/jmueducn/horse-report",
     "privacyPolicyURL": "https://github.com/jmueducn/horse-report/blob/main/PRIVACY.md",
     "termsOfServiceURL": "https://github.com/jmueducn/horse-report/blob/main/TERMS.md",
-    "defaultPrompt": "Research this horse or horse population with source-cited evidence and a clear conclusion."
+    "defaultPrompt": [
+      "Research this horse with verified live evidence.",
+      "Assess this mating and rank feasible stallions.",
+      "Build a documented census of matching horses."
+    ]
   }
 }

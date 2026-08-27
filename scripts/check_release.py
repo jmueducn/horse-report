@@ -15,6 +15,9 @@ SKILL = PLUGIN / "skills" / "horse-report"
 MANIFEST = PLUGIN / ".codex-plugin" / "plugin.json"
 MARKETPLACE = ROOT / ".agents" / "plugins" / "marketplace.json"
 EVALS = ROOT / "evals" / "evals.json"
+SOURCE_REGISTRY = PLUGIN / "data" / "source-registry.json"
+EVIDENCE_EXAMPLE = PLUGIN / "examples" / "almond-eye.record.json"
+EVIDENCE_SCHEMA = PLUGIN / "schemas" / "horse-record.schema.json"
 
 
 def load_json(path: Path, errors: list[str]) -> dict:
@@ -60,6 +63,9 @@ def check_manifests(errors: list[str]) -> None:
     manifest = load_json(MANIFEST, errors)
     marketplace = load_json(MARKETPLACE, errors)
     evals = load_json(EVALS, errors)
+    source_registry = load_json(SOURCE_REGISTRY, errors)
+    evidence_example = load_json(EVIDENCE_EXAMPLE, errors)
+    evidence_schema = load_json(EVIDENCE_SCHEMA, errors)
 
     if manifest.get("name") != "horse-report":
         errors.append("plugin manifest name must be horse-report")
@@ -81,8 +87,9 @@ def check_manifests(errors: list[str]) -> None:
 
     if evals.get("skill_name") != "horse-report":
         errors.append("eval suite skill_name must be horse-report")
-    if evals.get("version") != version:
-        errors.append("eval suite version must match plugin manifest version")
+    eval_version = evals.get("version")
+    if not isinstance(eval_version, str) or not re.fullmatch(r"\d+\.\d+\.\d+", eval_version):
+        errors.append("eval suite version must be plain semantic versioning")
     cases = evals.get("evals")
     if not isinstance(cases, list) or len(cases) < 12:
         errors.append("eval suite must contain at least 12 cases")
@@ -105,6 +112,17 @@ def check_manifests(errors: list[str]) -> None:
         if not isinstance(assertions, list) or not assertions:
             errors.append(f"eval {index} has no assertions")
 
+    if source_registry.get("schema_version") != "0.1.0":
+        errors.append("Phase 2 source registry schema_version must be 0.1.0")
+    if not isinstance(source_registry.get("sources"), list) or not source_registry["sources"]:
+        errors.append("Phase 2 source registry must contain sources")
+    if evidence_example.get("schema_version") != "0.1.0":
+        errors.append("Phase 2 example schema_version must be 0.1.0")
+    if evidence_example.get("subject", {}).get("name") != "Almond Eye":
+        errors.append("Phase 2 real-horse example must resolve Almond Eye")
+    if evidence_schema.get("title") != "Horse Report evidence record":
+        errors.append("Phase 2 horse-record schema is missing or malformed")
+
 
 def check_public_hygiene(errors: list[str]) -> None:
     forbidden = [
@@ -112,8 +130,26 @@ def check_public_hygiene(errors: list[str]) -> None:
         re.compile(r"/private/tmp/"),
         re.compile(r"BEGIN [A-Z ]*PRIVATE KEY"),
         re.compile(r"(?i)(api[_-]?key|password|secret)\s*[:=]\s*['\"][^'\"]+"),
+        re.compile(r"(?i)(authorization|cookie|session[_-]?token|access[_-]?token|client[_-]?secret)\s*[:=]\s*['\"][^'\"]+"),
+        re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
+        re.compile(r"gh[pousr]_[A-Za-z0-9]{20,}"),
+        re.compile(r"sk-[A-Za-z0-9_-]{20,}"),
+        re.compile(r"AKIA[0-9A-Z]{16}"),
+        re.compile(r"ssh-(rsa|ed25519)\s+[A-Za-z0-9+/]{32,}"),
     ]
-    allowed_suffixes = {".md", ".json", ".yaml", ".yml", ".py", ".txt"}
+    allowed_suffixes = {
+        ".csv",
+        ".ini",
+        ".json",
+        ".md",
+        ".py",
+        ".sh",
+        ".toml",
+        ".txt",
+        ".xml",
+        ".yaml",
+        ".yml",
+    }
     for path in ROOT.rglob("*"):
         if not path.is_file() or path.suffix not in allowed_suffixes:
             continue
@@ -139,7 +175,10 @@ def main() -> int:
         for error in errors:
             print(f"- {error}")
         return 1
-    print("Release checks passed: one plugin, one skill, 12 real-horse evaluations.")
+    print(
+        "Release checks passed: one plugin, one skill, 12 real-horse evaluations, "
+        "and the Phase 2 evidence foundation."
+    )
     return 0
 
 

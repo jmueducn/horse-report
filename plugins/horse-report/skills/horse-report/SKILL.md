@@ -44,7 +44,8 @@ Use capabilities available in the current environment rather than assuming produ
 4. **Cross-reference.** Confirm decisive facts from one authoritative source or two independent secondary sources. Record conflicts instead of silently choosing a convenient value.
 5. **Apply mode-specific analysis.** Use two or three relevant frameworks, but report actual retrieved data rather than generic theory. If paid or inaccessible data was not retrieved, say so.
 6. **Draft from `references/report_template.md`.** Write English and Japanese as independently natural sections when the task requests a bilingual report. For CENSUS mode, prioritize the evidence table and coverage statement; add Japanese only when requested or useful to the audience.
-7. **Deliver in the requested format.** For individual reports, prefer `<HorseName>_<Mode>_<YYYY-MM-DD>.docx` when Word generation is available. For CENSUS work, provide `<Subject>_CENSUS_<YYYY-MM-DD>.csv` plus a cited Markdown or Word summary.
+7. **Run the delivery gate.** Put a direct source URL beside every material fact or table row; a source register alone is not enough. Decision reports must state an explicit verdict and `Confidence: High / Medium / Low / Insufficient data`. In BREEDER mode, make each candidate's standing farm/country, fee season, fee, booking status, and evidence date explicit rather than leaving them implied by a link.
+8. **Deliver in the requested format.** For individual reports, prefer `<HorseName>_<Mode>_<YYYY-MM-DD>.docx` when Word generation is available. For CENSUS work, provide `<Subject>_CENSUS_<YYYY-MM-DD>.csv` plus a cited Markdown or Word summary.
 
 ## Source routing
 
@@ -61,6 +62,7 @@ For residence or “now in country X,” distinguish permanent import/residency 
 - Never invent a race time, rating, fee, mating, foal, owner, trainer, import status, or current location.
 - Label each material assertion **Confirmed**, **Probable**, **Unresolved**, or **Excluded** when the distinction matters.
 - A search-engine result, database stub, or automatically updated profile date is not proof of current status.
+- A bibliography or source register does not replace adjacent citations for material claims. If several cells share one source, cite it in the row or immediately before the table and state which rows it governs.
 - Explain paywalls, login barriers, 403 responses, stale records, and missing years.
 - For exhaustive requests, never call the result “all” without the coverage and stopping tests in `references/census_workflow.md`.
 
